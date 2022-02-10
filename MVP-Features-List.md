@@ -1,4 +1,4 @@
-### MVPS
+# MVPS
 ShouldSees, a Goodreads clone, is a website for users to track and share brief thoughts of the shows of their choice.
 ***
 
