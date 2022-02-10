@@ -1,4 +1,4 @@
-### Features List
+# ### MVPS
 ShouldSees, a Goodreads clone, is a website for users to track and share brief thoughts of the shows of their choice.
 ***
 
@@ -62,14 +62,14 @@ ShouldSees, a Goodreads clone, is a website for users to track and share brief t
 * Display a list of recent commonly used tags.
 * Users can search for other users to view all of their reviews.
 * Users can create and delete lists
-## Comments
+### Comments
 * Logged in users can post comments on reviews.
 * Logged in users can edit and delete their own comments.
 * All users can view comments on reviews.
-## Likes
+### Likes
 * Logged in users can “like” and “dislike” reviews and comments.
 * Logged in users can remove their own like/dislike from reviews and comments.
 * All users can see how many users have liked a review or comment.
-## Tags(genres)
+### Tags(genres)
 * Logged in users can add genre tags to their reviews via dropdown menu.
 * All users can click on tags to view a list of recent reviews that contain that tag.
