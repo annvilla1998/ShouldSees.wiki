@@ -21,7 +21,7 @@ All users not logged in will be redirected to the signup page. Logged in users c
 * GET /my-show-list
 
 # /show/:id
-For all users, this page displays the unique show selected with all of its data. Logged in users have the ability to view and change watch status through here.
+All users will see the unique show selected with all of its data. Logged in users have the ability to view and change watch status through here.
 * GET /show/:id
 * POST /show/:id/rating 
 * DELETE /show/:id/rating
