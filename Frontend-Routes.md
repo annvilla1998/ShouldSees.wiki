@@ -26,3 +26,12 @@ All users will see the unique show selected with all of its data. Logged in user
 * POST /show/:id/review
 * DELETE /show/:id/review
 
+# /show
+All users can view every show in the database
+* GET /show
+
+# /show/:genre
+All users can view all shows with the unique genre, selected from the navigation dropdown.
+* GET /show/:genre
+
+
