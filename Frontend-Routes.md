@@ -25,6 +25,4 @@ For all users, this page displays the unique show selected with all of its data.
 * GET /show/:id
 * POST /show/:id/rating 
 * DELETE /show/:id/rating
-* POST /show/:id/rating
-* DELETE /show/:id/rating
 
