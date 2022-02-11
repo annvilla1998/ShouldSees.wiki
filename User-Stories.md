@@ -29,7 +29,7 @@
     * I can log out of my account and be redirected to a page displaying recent shows.
       * So that I can easily log out to keep my information secure.
 
-### MVPs
+## MVPs
 ### My Shows
 * As a logged in user, I want to be able to add or delete shows to my already created lists of Watched, Watching, and To Watch
   * While on any page of the site:
