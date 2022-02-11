@@ -21,7 +21,7 @@ This page displays a list of all a logged in users currently watching, have watc
 * GET /my-show-list
 
 # /show/:id
-This page displays the unique show with all of its data. Logged in users can also have the ability to change watch status through here.
+This page displays the unique show with all of its data for users not signed up. Logged in users have the ability to change watch status through here.
 * GET /show/:id
 * POST /shows/:id/rating 
 * DELETE /shows/:id/rating
