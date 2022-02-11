@@ -17,7 +17,7 @@ This page displays the top ten rated shows in the database. Users who are not lo
 * DELETE /show/:id/rating
 
 # /my-show-list
-All users not logged in will be redirected to the signup page. Logged in users can view their currently watching, have watched, and want to watch. Logged in users have the ability to edit or delete a status.
+All users not logged in will be redirected to the signup page. Logged in users can view their currently watching, have watched, and want to watch. Logged in users have the ability to edit their watch status and delete a show from their list.
 * GET /my-show-list
 
 # /show/:id
