@@ -3,5 +3,5 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Reviews
 * A logged in user may delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
- **  DELETE /show/review/:id
+   * DELETE /show/review/:id
 
