@@ -46,7 +46,7 @@
   * From my profile:
     * I want to view a master overview timeline of all the shows that I changed the watch status for.
 ### Reviews
-*As a logged in user, I want to be able to rate and leave reviews of the shows that I watched to express my opinion of the show, as well as give it a rating of my choice.
+* As a logged in user, I want to be able to rate and leave reviews of the shows that I watched to express my opinion of the show, as well as give it a rating of my choice.
   * From the show’s page:
     * I want to be able to rate and leave a review of the show that I watched.
   * From My Shows:
