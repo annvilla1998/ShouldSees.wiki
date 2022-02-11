@@ -13,8 +13,8 @@ This page displays a log in form
 # /
 This page displays the top ten rated shows in the database. Users who are not logged in can view the login or sign up links. Logged in users can see a list of currently reading.
 * GET /
-* POST /shows/:id/rating
-* DELETE /shows/:id/rating
+* POST /show/:id/rating
+* DELETE /show/:id/rating
 
 # /my-show-list
 For all users not logged in will be redirected to the signup page. Logged in users can view their currently watching, have watched, and want to watch. Logged in users have the ability to edit or delete a status.
