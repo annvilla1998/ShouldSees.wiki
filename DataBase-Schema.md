@@ -10,7 +10,7 @@ MyShowLists
 | column name | data type | details                      |
 |-------------|-----------|------------------------------|
 | id          | integer   | not null, primary key        |
-| listName    | varchar   | default false                |
+| listName    | varchar   | not null                |
 | userId      | integer   | references users (users.id)  |
 
 Shows
