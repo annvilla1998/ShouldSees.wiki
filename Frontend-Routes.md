@@ -1,11 +1,11 @@
 # /
 ## Home page
-This is the home page
+This is the home page. This page shows the top rated shows in the database.
 * GET /
 
 # /users
 ## Log-in page
-This page displays a log in form, and sign in form
+This page displays a log in form, and sign in form.
 * GET /users/login/demo
 * GET /users/login
 * POST /users/login
@@ -15,7 +15,9 @@ This page displays a log in form, and sign in form
 
 # /show
 ## Shows page
-This page displays the top ten rated shows in the database. Users who are not logged in can view the login or sign up links. Logged in users can see a list of currently reading.
+This page displays all the shows in the database. Users who are not logged in can view all the shows, the shows' details, as well as reviews left on the shows' pages by other users. Logged in users can write reviews for any show, edit and delete their reviews, as well as add shows to their lists from shows' pages.
+* GET /show
+* GET /show/:id
 * POST /show/:id
 * GET /show/:id/review
 * POST /show/:id/review
@@ -24,22 +26,8 @@ This page displays the top ten rated shows in the database. Users who are not lo
 * DELETE /show/review/:id/delete
 
 # /my-show-list
-All users not logged in will be redirected to the signup page. Logged in users can view their currently watching, have watched, and want to watch. Logged in users have the ability to edit their watch status and delete a show from their list.
+All users not logged in will be redirected to the signup page. Logged in users can view their "want to watch", "currently watching", and "watched" lists. Logged in users are also able to delete any show from their list.
 * GET /my-show-list
 * POST /my-show-list/:id/show/:id/delete
-
-# /show/:id
-All users will see the unique show selected with all of its data. Logged in users have the ability to view and change watch status through here.
-* GET /show/:id
-* POST /show/:id/review
-* DELETE /show/:id/review
-
-# /show
-All users can view every show in the database
-* GET /show
-
-# /show/:genre
-All users can view all shows with the unique genre, selected from the navigation dropdown.
-* GET /show/:genre
 
 
