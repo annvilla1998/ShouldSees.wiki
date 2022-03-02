@@ -42,4 +42,5 @@ MyShowListShows
 | showsId      | integer   | references Shows (shows.id)          |
 
 
+![image](https://user-images.githubusercontent.com/89059894/156280045-3e9fd3c9-9ded-401b-adc7-8fcf50413057.png)
 
